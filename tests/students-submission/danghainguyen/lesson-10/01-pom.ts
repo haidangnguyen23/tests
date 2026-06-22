@@ -1,6 +1,6 @@
 import { Page, Locator } from '@playwright/test';
 
-class MaterialBasePage {
+export class MaterialBasePage {
     page: Page;
 
     xpathRegisterPage: string;
@@ -26,7 +26,7 @@ class MaterialBasePage {
     }
 }
 
-class RegisterPage extends MaterialBasePage {
+export class RegisterPage extends MaterialBasePage {
     xpathUsername: string;
     xpathEmail: string;
     xpathGenderMale: string;
